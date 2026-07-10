@@ -12,4 +12,3 @@ Here is an overview of Vim's history:
   2001 Sep 26 - Vim 6.0:  folding, plugins, vertical split
   2006 May 8  - Vim 7.0:  Spell check, omni completion, undo branches, tabs.
   2016 Sep 12 - Vim 8.0:  Jobs, async I/O, native packages.
-
